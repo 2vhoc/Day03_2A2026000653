@@ -54,4 +54,3 @@ Mã nguồn này được thiết kế như một **Nguyên mẫu Mức Sản xu
 
 ---
 
-*Chúc bạn lập trình vui vẻ! Hãy cùng xây dựng các agent thực sự hoạt động hiệu quả.*
